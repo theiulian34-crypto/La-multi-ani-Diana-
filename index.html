@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La mulți ani, Diana! ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f7e8e6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+        }
+        .envelope-wrapper {
+            position: relative;
+            width: 450px;
+            height: 300px;
+            background-color: #f08080;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            cursor: pointer;
+            margin-top: 100px;
+        }
+        .envelope-wrapper::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 0;
+            border-left: 225px solid transparent;
+            border-right: 225px solid transparent;
+            border-top: 150px solid #e57473;
+            transform-origin: top;
+            transition: transform 0.5s ease, z-index 0.2s ease 0.2s;
+            z-index: 3;
+        }
+        .envelope-wrapper::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 0;
+            border-left: 225px solid #fda996;
+            border-right: 225px solid #f49783;
+            border-bottom: 150px solid #f49783;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            z-index: 2;
+        }
+        .card {
+            position: absolute;
+            left: 25px;
+            bottom: 15px;
+            width: 400px;
+            height: 270px; 
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1), height 0.6s ease, z-index 0.6s;
+            z-index: 1;
+            overflow: hidden; 
+        }
+        .card-inner {
+            border: 2px dashed #f08080;
+            padding: 15px;
+            height: 100%;
+            overflow-y: auto; 
+        }
+        
+       
+        .card-inner::-webkit-scrollbar {
+            width: 6px;
+        }
+        .card-inner::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .card-inner::-webkit-scrollbar-thumb {
+            background-color: #f49783;
+            border-radius: 10px;
+        }
+
+        .text {
+            font-family: "Times new roman", cursive, sans-serif;
+            font-size: 20px;
+            text-align: center;
+            line-height: 1.6;
+            color: #003049;
+            margin: 0;
+            white-space: pre-line;
+        }
+        .text h2 {
+            margin-top: 0;
+            font-size: 26px;
+            color: #d64545;
+        }
+        
+        
+        .envelope-wrapper:hover::before {
+            transform: rotateX(180deg);
+            z-index: 0;
+        }
+        
+        
+        .envelope-wrapper:hover .card {
+            transform: translateY(-160px);
+            height: 380px; 
+            z-index: 4;
+        }
+        
+       
+        @media (max-width: 480px) {
+            .envelope-wrapper {
+                width: 320px;
+                height: 220px;
+                margin-top: 80px;
+            }
+            .envelope-wrapper::before {
+                border-left-width: 160px;
+                border-right-width: 160px;
+                border-top-width: 110px;
+            }
+            .envelope-wrapper::after {
+                border-left-width: 160px;
+                border-right-width: 160px;
+                border-bottom-width: 110px;
+            }
+            .card {
+                width: 280px;
+                left: 20px;
+                height: 190px;
+            }
+            .envelope-wrapper:hover .card {
+                transform: translateY(-120px);
+                height: 280px;
+            }
+            .text {
+                font-size: 17px;
+            }
+            .text h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="envelope-wrapper">
+        <div class="card">
+            <div class="card-inner">
+                <div class="text">
+                    <h2>Dragă Diana,</h2>
+                    <p>Nu a trecut mult timp de când ne-am cunoscut. A fost o întâmplare bruscă dar privind în spate, acea mică întâmplare a dus la atâtea lucruri frumoase de care ne putem bucura când ne amintim de ele. 
+                    
+                    Totuși nu vreau să vorbesc despre noi ci despre ziua de astăzi, ziua ta și ziua celei mai minunate persoane din viața mea. Această zi este despre tine și trebuie să te simți cea mai specială persoană din univers. 
+                    
+                    Îți doresc să rămâi aceeași persoană care mă face să zâmbesc în fiecare zi, să ai curaj atunci când lucrurile nu merg cum îți dorești și să nu lași niciodată pe nimeni să te facă să te îndoiești de tine. Iar, bineînțeles, sper să ai parte de cât mai multe pisici, pentru că știu cât de fericită te fac. 
+                    
+                    Nu am putut să te fac fericită mereu, ți-am cauzat uneori probleme sau chiar zile triste pe care le regret dar vreau să știi că mereu încerc din toată inima mea să te fac să te simți cea mai fericită persoană din lume. Sper să strălucești ca toate stelele universului la un loc, să fii la fel de caldă ca lumina soarelui vara și să știi că mereu voi fi luna ta. Te iubesc și te voi iubi până când nu vor mai exista stele în univers!
+
+                    La mulți ani, Diana, fata visurilor mele!
+                    Iuli ❤️</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
